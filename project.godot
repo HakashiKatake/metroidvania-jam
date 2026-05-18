@@ -8,11 +8,34 @@
 
 config_version=5
 
+[addons]
+
+metroidvania_system/settings_file="res://SampleProject/Resources/Settings.tres"
+
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="metroidvania-jam"
-config/features=PackedStringArray("4.5", "GL Compatibility")
+run/main_scene="res://SampleProject/Game.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
 config/icon="res://icon.svg"
+
+[autoload]
+
+MetSys="*res://addons/MetroidvaniaSystem/Nodes/Singleton.tscn"
+
+[display]
+
+window/size/viewport_width=864
+window/size/viewport_height=480
+window/per_pixel_transparency/allowed=true
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/MetroidvaniaSystem/EditorExtension/plugin.cfg", "res://addons/MetroidvaniaSystem/plugin.cfg")
 
 [rendering]
 
